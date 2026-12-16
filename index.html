@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#090b10">
+  <title>BLOODZONE — Lobby Alpha</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="scene"></div>
+  <div class="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">B</span><div><b>BLOODZONE</b><small> BATTLE ROYALE</small></div></div>
+    <div class="profile">
+      <div class="avatar">BZ</div>
+      <div class="profile-copy"><b>Recruta</b><small>NÍVEL <span id="level">01</span></small></div>
+      <div class="xp"><span></span></div>
+    </div>
+    <div class="currency"><span>◆</span> 1.250</div>
+  </header>
+
+  <aside class="side-nav">
+    <button class="nav-btn active" data-page="home"><i>⌂</i><span>INÍCIO</span></button>
+    <button class="nav-btn" data-page="characters"><i>♟</i><span>PERSONAGENS</span></button>
+    <button class="nav-btn" data-page="armory"><i>▤</i><span>ARSENAL</span></button>
+    <button class="nav-btn" data-page="store"><i>◇</i><span>LOJA</span></button>
+    <button class="nav-btn" data-page="missions"><i>☷</i><span>MISSÕES</span></button>
+  </aside>
+
+  <main class="content">
+    <section class="hero-copy" id="page-home">
+      <div class="eyebrow"><span class="dot"></span> TEMPORADA ZERO</div>
+      <h1>ENTRE NA<br><em>BLOODZONE</em></h1>
+      <p>Prepare seu equipamento. Reúna seu esquadrão.<br>Sobreviva até o último confronto.</p>
+      <div class="mode-card">
+        <div><small>MODO SELECIONADO</small><b>BATTLE ROYALE</b><span>50 JOGADORES · MAPA ABERTO</span></div>
+        <button id="modeBtn" class="change-mode">ALTERAR</button>
+      </div>
+      <button id="playBtn" class="play-btn"><span>▶</span> JOGAR</button>
+      <small class="prototype-note">PROTÓTIPO DE LOBBY · PARTIDAS ONLINE EM DESENVOLVIMENTO</small>
+    </section>
+
+    <section class="panel hidden" id="page-characters">
+      <div class="panel-head"><small>COLEÇÃO</small><h2>PERSONAGENS</h2></div>
+      <div class="feature-card"><div class="silhouette">BZ</div><div><b>OPERADOR ZERO</b><p>Personagem inicial do BLOODZONE.</p><span class="tag">DISPONÍVEL</span></div></div>
+      <button class="outline-btn" id="selectCharacter">SELECIONAR OPERADOR</button>
+    </section>
+
+    <section class="panel hidden" id="page-armory">
+      <div class="panel-head"><small>EQUIPAMENTO</small><h2>ARSENAL</h2></div>
+      <div class="empty-state"><div>▤</div><b>ARSENAL EM DESENVOLVIMENTO</b><p>Os equipamentos serão adicionados nas próximas versões.</p></div>
+    </section>
+
+    <section class="panel hidden" id="page-store">
+      <div class="panel-head"><small>PERSONALIZAÇÃO</small><h2>LOJA</h2></div>
+      <div class="empty-state"><div>◇</div><b>LOJA EM DESENVOLVIMENTO</b><p>Itens cosméticos originais chegarão em uma atualização futura.</p></div>
+    </section>
+
+    <section class="panel hidden" id="page-missions">
+      <div class="panel-head"><small>PROGRESSÃO</small><h2>MISSÕES</h2></div>
+      <div class="mission"><span>01</span><div><b>Primeiro acesso</b><p>Conheça o lobby do BLOODZONE.</p><small>RECOMPENSA: 100 XP</small></div><strong>0/1</strong></div>
+      <div class="mission"><span>02</span><div><b>Preparação</b><p>Visite a área de personagens.</p><small>RECOMPENSA: 150 XP</small></div><strong>0/1</strong></div>
+    </section>
+  </main>
+
+  <footer class="bottom-bar">
+    <div class="server-status"><span class="dot"></span> SERVIDOR: <b>PROTÓTIPO LOCAL</b></div>
+    <button id="settingsBtn" class="settings-btn">⚙ CONFIGURAÇÕES</button>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-card">
+      <button class="close" id="closeModal">×</button>
+      <small id="modalKicker">BLOODZONE</small>
+      <h2 id="modalTitle">CONFIGURAÇÕES</h2>
+      <div id="modalBody">
+        <label>Qualidade gráfica<select id="quality"><option>Equilibrada</option><option>Baixa</option><option>Alta</option></select></label>
+        <label>Áudio geral<input id="volume" type="range" min="0" max="100" value="70"></label>
+        <p class="modal-hint">As opções serão conectadas aos sistemas do jogo nas próximas versões.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
